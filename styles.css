@@ -334,3 +334,78 @@ footer a:hover { color: var(--gold-bright); text-decoration: underline; }
   .sun-disc { animation: none; }
   html { scroll-behavior: auto; }
 }
+
+/* Curriculum Vitae */
+.cv { max-width: 1080px; margin: 0 auto; padding: 5rem 1.5rem; }
+
+.cv-lead {
+  text-align: center;
+  color: var(--ink);
+  max-width: 720px;
+  margin: -1.4rem auto 2.6rem;
+  line-height: 1.7;
+  font-size: 0.98rem;
+}
+
+.cv-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.4rem;
+}
+
+.cv-block {
+  border: 1px solid rgba(232, 193, 90, 0.25);
+  border-radius: 10px;
+  padding: 1.8rem 1.6rem;
+  background: linear-gradient(160deg, rgba(232, 193, 90, 0.06), rgba(255, 255, 255, 0.015));
+  backdrop-filter: blur(4px);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.cv-block:hover {
+  transform: translateY(-4px);
+  border-color: rgba(232, 193, 90, 0.55);
+}
+
+.cv-block.wide { grid-column: 1 / -1; }
+
+.cv-block h4 {
+  font-family: "Cinzel", serif;
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  color: var(--gold-bright);
+  margin-bottom: 1rem;
+}
+
+.cv-block ul { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; }
+
+.cv-block li {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--muted);
+  padding-left: 1.1rem;
+  position: relative;
+}
+
+.cv-block li::before {
+  content: "𓋹";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 0.6rem;
+  color: var(--gold-dim);
+}
+
+.cv-link { text-align: center; margin-top: 2.4rem; }
+
+.cv-link a {
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--gold-dim);
+  padding-bottom: 0.3em;
+}
+
+.cv-link a:hover { color: var(--gold-bright); }
