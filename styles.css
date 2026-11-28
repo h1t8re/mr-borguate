@@ -343,7 +343,7 @@ footer a:hover { color: var(--gold-bright); text-decoration: underline; }
   color: var(--ink);
   max-width: 720px;
   margin: -1.4rem auto 2.6rem;
-  line-height: 1.7;
+  line-height: 1.75;
   font-size: 0.98rem;
 }
 
@@ -354,17 +354,17 @@ footer a:hover { color: var(--gold-bright); text-decoration: underline; }
 }
 
 .cv-block {
-  border: 1px solid rgba(232, 193, 90, 0.25);
+  border: 1px solid rgba(232, 193, 90, 0.3);
   border-radius: 10px;
   padding: 1.8rem 1.6rem;
-  background: linear-gradient(160deg, rgba(232, 193, 90, 0.06), rgba(255, 255, 255, 0.015));
+  background: linear-gradient(160deg, rgba(232, 193, 90, 0.07), rgba(255, 255, 255, 0.02));
   backdrop-filter: blur(4px);
   transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
 .cv-block:hover {
   transform: translateY(-4px);
-  border-color: rgba(232, 193, 90, 0.55);
+  border-color: rgba(232, 193, 90, 0.6);
 }
 
 .cv-block.wide { grid-column: 1 / -1; }
@@ -372,31 +372,34 @@ footer a:hover { color: var(--gold-bright); text-decoration: underline; }
 .cv-block h4 {
   font-family: "Cinzel", serif;
   font-size: 1.05rem;
-  letter-spacing: 0.08em;
+  font-weight: 700;
+  letter-spacing: 0.1em;
   color: var(--gold-bright);
-  margin-bottom: 1rem;
+  margin-bottom: 1.1rem;
+  border-bottom: 1px solid rgba(232, 193, 90, 0.2);
+  padding-bottom: 0.6rem;
 }
 
-.cv-block ul { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; }
+.cv-block ul { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
 
 .cv-block li {
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   line-height: 1.6;
-  color: var(--muted);
-  padding-left: 1.1rem;
+  color: var(--ink);
+  padding-left: 1.2rem;
   position: relative;
 }
 
 .cv-block li::before {
-  content: "𓋹";
+  content: "\25C8";
   position: absolute;
   left: 0;
-  top: 0;
-  font-size: 0.6rem;
-  color: var(--gold-dim);
+  top: 0.05em;
+  font-size: 0.7rem;
+  color: var(--gold);
 }
 
-.cv-link { text-align: center; margin-top: 2.4rem; }
+.cv-link { text-align: center; margin-top: 2.6rem; }
 
 .cv-link a {
   color: var(--gold);
@@ -406,6 +409,7 @@ footer a:hover { color: var(--gold-bright); text-decoration: underline; }
   text-transform: uppercase;
   border-bottom: 1px solid var(--gold-dim);
   padding-bottom: 0.3em;
+  transition: color 0.25s ease;
 }
 
-.cv-link a:hover { color: var(--gold-bright); }
+.cv-link a:hover { color: var(--gold-bright); border-color: var(--gold-bright); }
