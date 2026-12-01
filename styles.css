@@ -530,3 +530,28 @@ footer a:hover { color: var(--gold-bright); text-decoration: underline; }
 }
 
 .sun-card p { font-size: 0.92rem; line-height: 1.65; color: var(--muted); }
+
+.sun-card.personal {
+  border-color: rgba(255, 224, 138, 0.55);
+  background: linear-gradient(160deg, rgba(255, 224, 138, 0.12), rgba(232, 193, 90, 0.04));
+  box-shadow: 0 0 40px rgba(232, 193, 90, 0.1);
+}
+
+.sun-creed { border-left: 2px solid var(--gold-dim); padding-left: 1.4rem; }
+
+.sun-creed p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--ink);
+  font-style: italic;
+}
+
+.sun-creed cite {
+  display: block;
+  margin-top: 0.8rem;
+  font-style: normal;
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
